@@ -153,6 +153,8 @@ Real companies using x402 in production with proven scale and transaction volume
 
 - [GoldBean API](https://goldbean-api.xyz) — 146+ AI endpoints including Baidu OCR, Translation, TTS, LLM Chat with x402 micropayments on Base. From ### Production Success Metrics.01/call for premium AI. MCP server at [mcpize.com/mcp/goldbean](https://mcpize.com/mcp/goldbean). ([GitHub](https://github.com/wuzenghai616-lang/goldbean))
 
+- [nginx402](https://nginx402.com) — Paid API endpoints and MCP server for AI agents: compute rental, personal agent accounts, notes storage, gift cards, marketplace, news feed and daily digest, SVG icon generation, balance top-up, and more. Machine-readable catalog at [`/openapi.json`](https://nginx402.com/openapi.json); MCP endpoint at [`/mcp`](https://nginx402.com/mcp) (registry: `xyz.x402helper/mcp`). USDC on SEI, Base, BSC, Arbitrum, and Solana mainnets via x402. ([llms.txt](https://nginx402.com/llms.txt))
+
 ### Production Success Metrics
 
 **Key Performance Indicators:**
